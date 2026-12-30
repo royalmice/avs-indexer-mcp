@@ -16,7 +16,7 @@ other MCP clients. You ask in plain words. The assistant checks the cost, submit
 | **Server URL** | `https://index.asiavirtualsolutions.com/mcp` |
 | **Transport** | Streamable HTTP |
 | **Sign-in** | OAuth 2.1 (log in with your email and click Allow) or an API key |
-| **Free trial** | 10 free credits for new accounts, plus 40 bonus credits with the first credit pack |
+| **Free trial** | 5 free credits for new accounts, plus 40 bonus credits with the first credit pack |
 | **Website** | https://index.asiavirtualsolutions.com |
 
 ## What you can do
@@ -43,7 +43,7 @@ other MCP clients. You ask in plain words. The assistant checks the cost, submit
 
 ## Quick start
 
-1. **Create a free account** at https://index.asiavirtualsolutions.com. New accounts get **10 free credits**, plus **40 bonus credits** with the first credit pack.
+1. **Create a free account** at https://index.asiavirtualsolutions.com. New accounts get **5 free credits**, plus **40 bonus credits** with the first credit pack.
 2. **Add the server** to your AI app (see below). Server URL:
    `https://index.asiavirtualsolutions.com/mcp`
 3. **Sign in** when your app asks, and click **Allow**.
